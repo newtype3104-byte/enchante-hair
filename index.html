@@ -26,7 +26,7 @@
   .error-msg { text-align:center; padding:3rem 1rem; color:var(--red); font-size:0.85rem; display:none; }
   .menu-filter { padding:1rem 1rem 0; }
   .menu-label { font-size:0.65rem; letter-spacing:0.1em; color:var(--text-dim); text-transform:uppercase; margin-bottom:0.5rem; }
-  .menu-chips { display:flex; gap:0.4rem; overflow-x:auto; padding-bottom:0.5rem; -webkit-overflow-scrolling:touch; scrollbar-width:none; }
+  .menu-chips { display:flex; flex-wrap:wrap; gap:0.4rem; padding-bottom:0.5rem; }
   .menu-chips::-webkit-scrollbar { display:none; }
   .chip { flex-shrink:0; padding:0.55rem 1rem; border-radius:100px; border:1.5px solid var(--border); background:rgba(255,255,255,0.03); color:var(--text); font-size:0.88rem; font-family:inherit; cursor:pointer; transition:all 0.2s; white-space:nowrap; }
   .chip.active { background:var(--gold); color:var(--bg); border-color:var(--gold); font-weight:700; }
