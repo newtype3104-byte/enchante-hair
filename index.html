@@ -434,7 +434,8 @@ function render() {
   const today = getToday();
   const effectiveMinutes = selectedMinutes;
   DATA.forEach(d => {
-    const isPast = (d.monthNum < today.month)||(d.monthNum===today.month && d.day<today.day);
+    // 年をまたいでも正しく比べるため、年月日（YYYY-MM-DD）で比べる（12月に1月の日を「過ぎた日」にしない）
+    const isPast = toDateStr(d.monthNum, d.day) < toDateStr(today.month, today.day);
     const isToday = d.monthNum===today.month && d.day===today.day;
     let filteredSlots = d.slots;
     let noMatchForMenu = false;
